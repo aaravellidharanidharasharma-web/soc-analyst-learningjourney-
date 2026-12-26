@@ -1,4 +1,4 @@
-Day 2 – Threats, Vulnerabilities and Risks
+ Day 2 – Threats, Vulnerabilities and Risks
 
 1. What is a Threat?
 
