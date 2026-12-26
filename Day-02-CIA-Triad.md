@@ -41,4 +41,4 @@ Imagine a house with a weak door lock.
 
 Learning Status
 
-Completed – Day 2 of my SOC Analyst Learning Journey.
+Completed – Day 2 of my SOC Analyst Learning Journey. 
